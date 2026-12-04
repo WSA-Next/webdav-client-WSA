@@ -5,7 +5,7 @@
 
 Component code: `src/webdavfs.c` (filesystem), `scripts/webdavfs.sh`
 (reconciler). Injection into `initrd.img`: `twrp.py` in
-[twrp-for-wsa](https://github.com/WSA-Installer/twrp-for-wsa)
+[twrp-for-wsa](https://github.com/WSA-Next/twrp-for-wsa)
 (`inject_webdavfs_files()`, `build_boot_script()`).
 
 ---
