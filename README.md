@@ -12,7 +12,7 @@
 
 **Mount Windows folders inside WSA as normal Android storage — full read-write, no APK, no root-permission dialogs, no host-IP discovery.**
 
-Part of the [WSA Next](https://github.com/WSA-Installer) organization.
+Part of the [WSA Next](https://github.com/WSA-Next) organization.
 
 [Release Assets](../../releases) · [Quick Start](#quick-start) · [Architecture](docs/architecture.md) · [Registry Contract](docs/registry-contract.md) · [Reconciler](docs/reconciler.md) · [Building](docs/building.md)
 
@@ -43,7 +43,7 @@ Part of the [WSA Next](https://github.com/WSA-Installer) organization.
 
 ## Introduction
 
-**WebDAV Client WSA** lets any Android app inside WSA read and write files on Windows shares that are published by the [WSA Next](https://github.com/WSA-Installer) host application's built-in WebDAV server — without copying files, without an APK, and without granting root to any app.
+**WebDAV Client WSA** lets any Android app inside WSA read and write files on Windows shares that are published by the [WSA Next](https://github.com/WSA-Next) host application's built-in WebDAV server — without copying files, without an APK, and without granting root to any app.
 
 It works in two layers:
 
@@ -89,7 +89,7 @@ Both files are injected into WSA's `initrd.img` by [TWRP for WSA](https://github
 - **Mount tracking** — persistent state file (`/data/adb/webdavfs-state`) enables label-change remounts and unmounts of drives that disappear from the registry
 - **Graceful outage handling** — existing mounts are **retained** during registry outages (45 s grace) to avoid detaching unrelated paths
 - **Media rescan** — broadcasts `MEDIA_MOUNTED` after every mount/unmount so MTP and file managers see the change immediately
-- **Triple logging** — `/data/adb/lsp-boot.log`, `/storage/emulated/0/WSA Installer/post-fs-data.log`, and the early-boot `post-fs-data.log` next to the script
+- **Triple logging** — `/data/adb/lsp-boot.log`, `/storage/emulated/0/WSA Next/post-fs-data.log`, and the early-boot `post-fs-data.log` next to the script
 
 ---
 
@@ -275,7 +275,7 @@ Logs (all three are written by the reconciler):
 adb root
 adb shell cat /data/adb/lsp-boot.log
 # or, no root needed:
-# C:\Users\…\AppData\Local\Packages\…\LocalState\sharedfs\storage\emulated\0\WSA Installer\post-fs-data.log
+# C:\Users\…\AppData\Local\Packages\…\LocalState\sharedfs\storage\emulated\0\WSA Next\post-fs-data.log
 ```
 
 ---
@@ -284,7 +284,7 @@ adb shell cat /data/adb/lsp-boot.log
 
 ## Credits
 
-- Built by the [WSA Next](https://github.com/WSA-Installer) team
+- Built by the [WSA Next](https://github.com/WSA-Next) team
 - Cross-compilation via [zig](https://ziglang.org/) · TLS via [Mbed TLS](https://www.trustedfirmware.org/projects/mbed-tls/) · FUSE protocol per `linux/fuse.h`
 
 ---
