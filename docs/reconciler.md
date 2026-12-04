@@ -5,7 +5,7 @@
 
 Code: `scripts/webdavfs.sh`. Launched in the background by the
 `post-fs-data.sh` launcher block injected by
-[TWRP for WSA](https://github.com/WSA-Installer/twrp-for-wsa).
+[TWRP for WSA](https://github.com/WSA-Next/twrp-for-wsa).
 
 ---
 
@@ -76,7 +76,7 @@ Every log line is appended to **three** destinations (plus stdout):
 | Path | Lifetime | Audience |
 |:-----|:---------|:---------|
 | `/data/adb/lsp-boot.log` | persistent across boots | debugging via `adb root` |
-| `/storage/emulated/0/WSA Installer/post-fs-data.log` | persistent, user-accessible | end user (no root needed) |
+| `/storage/emulated/0/WSA Next/post-fs-data.log` | persistent, user-accessible | end user (no root needed) |
 | `$(dirname "$0")/post-fs-data.log` | tmpfs, wiped next boot | early-boot visibility in logcat |
 
 Prefix: `[WebDAV]`. Typical session:
