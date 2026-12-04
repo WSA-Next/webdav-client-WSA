@@ -5,7 +5,7 @@
 
 Code: `scripts/webdavfs.sh`. Launched in the background by the
 `post-fs-data.sh` launcher block injected by
-[TWRP for WSA](https://github.com/WSA-Installer/twrp-for-wsa).
+[TWRP for WSA](https://github.com/WSA-Next/twrp-for-wsa).
 
 ---
 
