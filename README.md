@@ -8,7 +8,7 @@
 ![WSA](https://img.shields.io/badge/WSA-any-rooted-green?style=for-the-badge)
 ![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-WSA_(x86__64%2FAArch64)-4caf50?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Source--Available-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
 **Mount Windows folders inside WSA as normal Android storage — full read-write, no APK, no root-permission dialogs, no host-IP discovery.**
 
@@ -293,4 +293,4 @@ adb shell cat /data/adb/lsp-boot.log
 
 ## License
 
-Source-available. See the repository for details.
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
